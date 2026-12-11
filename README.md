@@ -56,4 +56,4 @@ MATLAB App Designer
 
 ## Project Screenshot
 
-![Signal Transformation GUI](Signal-Transformation-GUI.png)
+![Signal Transformation GUI](image.png)
