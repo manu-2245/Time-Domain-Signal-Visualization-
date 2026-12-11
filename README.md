@@ -53,3 +53,7 @@ An interactive application that helps users understand continuous-time signals a
 
 ## Developed Using
 MATLAB App Designer
+
+## Project Screenshot
+
+![Signal Transformation GUI](Signal-Transformation-GUI.png)
